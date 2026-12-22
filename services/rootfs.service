@@ -1,0 +1,2 @@
+type = oneshot
+exec = mount -o remount,rw /
