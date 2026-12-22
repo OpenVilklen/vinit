@@ -1,0 +1,2 @@
+type = oneshot
+exec = hostname openvilklen

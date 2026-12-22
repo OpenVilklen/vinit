@@ -1,0 +1,4 @@
+# Login screen. Our own login app will go here later
+exec = /sbin/agetty --noclear tty1 linux
+restart = always
+after = rootfs hostname
